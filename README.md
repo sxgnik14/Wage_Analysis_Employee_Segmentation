@@ -52,7 +52,7 @@ The project uses a dataset containing individual-level information on male worke
 
 *Note: The dataset contains repeated observations for individuals across multiple years.*
 
-## 🛠️ Tools and Technologies
+## Tools and Technologies
 
 The project is implemented using:
 
