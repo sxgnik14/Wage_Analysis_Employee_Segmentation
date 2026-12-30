@@ -201,10 +201,10 @@ Wage-Analysis-and-Clustering/
     └── Statistical Summaries and Cluster Profiles
 ```
 
-## 👨‍💻 Programming Language
+## Programming Language
 
 R
 
-## 📚 Acknowledgement
+## Acknowledgement
 
 This project is undertaken as a statistical data analysis exercise, combining exploratory statistics, multivariate analysis, and unsupervised learning techniques to investigate wage structures and individual-level heterogeneity.
